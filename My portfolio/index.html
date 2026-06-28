@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav>
+    <a href="#hero" class="nav-logo">Tamizhan Elango</a>  <!-- EDIT: your name -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#certifications">Certificates</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#extracurricular">Extra Curricular</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">👋 Welcome to my portfolio</p>
+      <h1 class="hero-name"><span>Tamizhan Elango</span></h1>  <!-- EDIT -->
+      <p class="hero-role">AI/ML Engineer,Full Stack Developer</p>  <!-- EDIT your roles -->
+      <p class="hero-bio">
+       Building intelligent software with AI, scalable engineering, and a passion for solving real-world problems.
+        <!-- EDIT: your own short bio (2-3 sentences) -->
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <!-- EDIT: optionally add a CV link below -->
+        <!-- <a href="your-cv.pdf" class="btn btn-outline" download>Download CV</a> -->
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <!-- EDIT: replace src with your photo path e.g. src="photo.jpg" -->
+      <img src="./Passport size photo.jpeg" alt="Your Name"
+        onerror="this.outerHTML='<div class=\'hero-photo-placeholder\'>📷<br>Add your<br>photo here</div>'"/>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about">
+    <div class="section-inner">
+      <p class="section-label">Who I Am</p>
+      <h2 class="section-title">About Me</h2>
+      <div class="divider"></div>
+      <div class="about-grid">
+        <div class="about-photo-wrap">
+          <!-- EDIT: same as hero – replace with your actual image -->
+          <img src="./Passport size photo.jpeg" alt="About photo"
+            onerror="this.outerHTML='<div class=\'about-photo-placeholder\'>📷 Your photo here</div>'"/>
+        </div>
+        <div class="about-text">
+          <!-- EDIT: write your own about paragraphs -->
+          <p> Hi, I'm <strong>Tamizhan Elango</strong> — a Fullstack Developerand AI enthusiast passionate about building intelligent, scalable, and impactful software solutions.</p>
+          <p>Currently pursuing my masters degree in University of Liverpool,United Kingdom.As a recently graduated with a Bachelor's degree in Computer Science and Engineering, where I developed a strong foundation in software development, machine learning, deep learning, and modern web technologies. Throughout my academic journey, I transformed ideas into real-world applications, from AI-powered medical diagnostic systems and computer vision models to blockchain-based digital identity solutions and full-stack web applications.</p>
+          <p>I enjoy solving challenging problems, writing clean and maintainable code, and continuously exploring emerging technologies. My experience spans Python, Java, JavaScript, React, Django, SQL, Machine Learning, Deep Learning and RESTful application development, with a strong focus on building reliable and user-centric software.</p>
+          <p>Beyond coding, I have authored research publications, mentored junior students through technical sessions, and actively participated in projects that combine innovation with practical impact. I believe the best software is not only technically sound but also designed to solve meaningful problems.</p>
+          <p>I’m actively seeking opportunities as an AI/ML Engineer, Full Stack Developer, or Software Engineer in the UK where I can contribute to impactful products, solve real-world problems, and continue growing as a developer.</p>
+
+          <!-- EDIT: your quick facts -->
+          <div class="about-facts">
+            <div class="fact">
+              <div class="fact-label">Location</div>
+              <div class="fact-value">Liverpool, United Kingdom</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">Degree</div>
+              <div class="fact-value">MSc(DS&AI)/B.E(CSE)</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">Email</div>
+              <div class="fact-value">tamizhan2603@email.com</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">Status</div>
+              <div class="fact-value">Open to Opportunities</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section id="education">
+    <div class="section-inner">
+      <p class="section-label">Academic Background</p>
+      <h2 class="section-title">Education</h2>
+      <div class="divider"></div>
+      <div class="timeline">
+
+          <div class="timeline-item">
+          <div class="timeline-degree">Master of Science in Advanced Data Science and Artificial Intelligence</div>
+          <div class="timeline-school">University of Liverpool</div>
+          <div class="timeline-meta">
+            <span>📅 2026-2027</span>
+            <span>📍 Liverpool, United Kingdom</span>
+          </div>
+          <div class="timeline-desc">Relevant coursework: Big Data Analytics, Deep Learning, Natural Language Processing,Bio Inspired Learning,Computer Vision.</div>
+        </div>
+
+        <!-- EDIT: fill in your degrees – duplicate this block for more -->
+        <div class="timeline-item">
+          <div class="timeline-degree">Bachelor of Engineering in Computer Science</div>
+          <div class="timeline-school">Anna University / Paavai College of Engineering</div>
+          <div class="timeline-meta">
+            <span>📅 2021 – 2025</span>
+            <span>📍 Namakkal, India</span>
+            <span>🎓 CGPA: 9.4 / 10</span>
+          </div>
+          <div class="timeline-desc">Relevant coursework: Data Structures, Machine Learning, Computer Networks, Database Systems, Operating Systems.</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-degree">Higher Secondary (XII) – Science</div>
+          <div class="timeline-school">Vaigai Matric Higher Secondary School</div>
+          <div class="timeline-meta">
+            <span>📅 2019 – 2020</span>
+            <span>📍 Salem, India</span>
+            <span>🎯 Score: 82%</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-degree">Secondary School (X) </div>
+          <div class="timeline-school">Vaigai Matric Higher Secondary School</div>
+          <div class="timeline-meta">
+            <span>📅 2017 – 2028</span>
+            <span>📍 Salem, India</span>
+            <span>🎯 Score: 95%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section id="skills">
+    <div class="section-inner">
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">Skills</h2>
+      <div class="divider"></div>
+      <!-- EDIT: add/remove skill pills in each category -->
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-category">Languages</div>
+          <div class="skill-pills">
+            <span class="pill">Python</span>
+            <span class="pill">Java</span>
+            <span class="pill">C++</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">SQL</span>
+            <span class="pill">C</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-category">Web / Frameworks</div>
+          <div class="skill-pills">
+            <span class="pill">HTML/CSS</span>
+            <span class="pill">React</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">Django</span>
+            <span class="pill">Mongo DB</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-category">AI / ML</div>
+          <div class="skill-pills">
+            <span class="pill">Machine Learning</span>
+            <span class="pill">Deep Learning</span>
+            <span class="pill">NLP</span>
+            <span class="pill">Vision Transformer</span>
+            <span class="pill">LLM</span>
+          </div>
+        </div>
+         <div class="skill-card">
+          <div class="skill-category">Libraries</div>
+          <div class="skill-pills">
+            <span class="pill">TensorFlow</span>
+            <span class="pill">PyTorch</span>
+            <span class="pill">Scikit-Learn</span>
+            <span class="pill">Numpy</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">Keras</span>
+            <span class="pill">Matplotlib</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-category">Tools & Platforms</div>
+          <div class="skill-pills">
+            <span class="pill">Git</span>
+            <span class="pill">Vercel</span>
+            <span class="pill">Netlify</span>
+            <span class="pill">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-category">Software Engineering</div>
+          <div class="skill-pills">
+            <span class="pill">DSA</span>
+            <span class="pill">SDLC</span>
+            <span class="pill">System Design</span>
+            <span class="pill">CI/CD</span>
+            <span class="pill">Computer Networks</span>
+
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-category">Soft Skills</div>
+          <div class="skill-pills">
+            <span class="pill">Leadership</span>
+            <span class="pill">Team Work</span>
+            <span class="pill">Problem Solving</span>
+            <span class="pill">Critical Thinking</span>
+            <span class="pill">Communication</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section id="projects">
+    <div class="section-inner">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Projects</h2>
+      <div class="divider"></div>
+      <!-- EDIT: duplicate .project-card for each project -->
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-body">
+            <div class="project-title">UNCERTAINTY-AWARE MULTIMODAL TRANSFORMER FRAMEWORK FOR EARLY DETECTION OF NEURODEGENERATIVE DISORDERS WITH CLINICAL EXPLAINABILITY.</div>
+            <div class="project-desc">
+                <ul>
+                    <li>Designed and developed a multimodal transformer model integrating MRI imaging data, clinical biomarkers, and cognitive assessment features for early neurodegenerative disease prediction.</li>
+                    <li>Applied computer vision techniques and transformer-based attention mechanisms on 10,000+ medical samples for feature extraction and representation learning.</li>
+                    <li>Implemented uncertainty-aware prediction using Bayesian inference, improving model reliability by 18% compared to baseline approaches.</li>
+                    <li>Achieved 94.2% classification accuracy, 92.8% F1-score, and 95.1% sensitivity, demonstrating strong clinical-grade predictive performance.Reduced inference latency by 35% through optimized machine learning pipelines.</li>
+                    <li>Integrated explainable AI techniques (SHAP and LIME) to enhance interpretability and clinical trust in model predictions.</li>
+                </ul>  
+            </div>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">SHAP</span><span class="tag">LIME</span><span class="tag">Scikit-Learn</span><span class="tag">Transformers</span><span class="tag">NumPy</span><span class="tag">OpenCV</span></div>
+            <div class="project-links">
+              <a href="https://github.com/yourusername/project" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-body">
+            <div class="project-title">EMPOWERING SELF-SOVEREIGN DIGITAL IDENTITY: A BLOCKCHAIN AND MACHINE LEARNING APPROACH TO ENHANCE SECURITY AND PRIVACY</div>
+            <div class="project-desc">
+                <ul>
+                  <li>Designed and implemented a blockchain-based digital identity system, improving data privacy and user control by 90% compared to traditional centralized models</li>
+                  <li>Integrated a trustworthiness prediction model using logistic regression, achieving ~95% accuracy on synthetic identity behavior datasets</li>
+                  <li>Utilized RSA encryption and Lookup Substitution Algorithm for secure, privacypreserving credential sharing</li>
+                  <li>Reduced identity verification latency by 30% by decentralizing authentication logic</li>
+                  <li>Developed and tested the system using Python, Solidity (smart contracts), and web3 libraries, ensuring interoperability with Ethereum-compatible platforms</li>
+                </ul> 
+            </div>
+            <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">Scikit-Learn</span><span class="tag">My SQL</span><span class="tag">NumPy</span><span class="tag">Custom Wallet Chain</span></div>
+            <div class="project-links">
+              <a href="https://github.com/yourusername/project" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+         <div class="project-card">
+          <div class="project-body">
+            <div class="project-title">SEEDED OR SEEDLESS? VISUAL CLASSIFICATION OF FRUITS USING TRANSFER LEARNING AND EXPLAINABLE DEEP LEARNING MODELS</div>
+            <div class="project-desc">
+                <ul>
+                  <li>Developed a deep learning model using Transfer Learning with EfficientNetB0, achieving 92% accuracy in classifying fruits as seeded or seedless</li>
+                  <li>Employed Grad-CAM and LIME for explainable AI (XAI) to visualize and interpret model decision-making processes</li>
+                  <li>Preprocessed over 3,000 labeled fruit images using OpenCV and data augmentation techniques to enhance model generalization</li>
+                  <li>Reduced training time by 40% using pre-trained weights, improving efficiency on limited hardware (Google Colab)</li>
+                  <li>Evaluated model performance with precision, recall, and F1-score, ensuring robustness across multiple fruit types</li>
+                  <li>Integrated the model into a user-friendly Python interface for batch image predictions and analysis</li>
+                </ul> 
+            </div>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">Keras</span><span class="tag">Grad-CAM</span><span class="tag">EfficientNetB0</span><span class="tag">Scikit-Learn</span><span class="tag">OpenCV</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span></div>
+            <div class="project-links">
+              <a href="https://github.com/yourusername/project" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="project-card">
+          <div class="project-body">
+            <div class="project-title">RESPONSIVE USER INTERFACE FOR RESTAURANT WEBSITE USING REACT</div>
+            <div class="project-desc">
+                <ul>
+                  <li>Developed a fully responsive and mobile-first restaurant website using React.js and Tailwind CSS, enhancing user accessibility across 100% of screen sizes</li>
+                  <li>Implemented key features including menu display, reservation form, image gallery, and Google Maps integration for location access in order to increase the business objectives and user requirements.
+                    <li>Designed reusable components (navbar, footer, menu cards, modal forms), reducing code redundancy by 30%</li>
+                    <li>Achieved less than 1s page load speed through component optimization and lazy loading of assets, improving user experience and SEO performance</li>
+                    <li>Integrated form validation and dynamic rendering using React Hooks and useState/useEffect utilized CI/CD pipelines for optimizing code.</li>
+                    <li>Deployed the application using Vercel (or Netlify – update if different), ensuring continuous integration and live preview</li>
+                    <li>Implemented a door delivery module for purchased products, enhancing user convenience and post-purchase experience.</li>
+                </ul> 
+            </div>
+            <div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">Vercel</span></div>
+            <div class="project-links">
+              <a href="https://github.com/yourusername/project" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </div>
+      
+        <div class="project-card">
+          <div class="project-body">
+            <div class="project-title">BUS RESERVATION SYSTEM USING DJANGO</div>
+            <div class="project-desc">
+                <ul>
+                  <li>Built a full-stack bus reservation web application using Django as the backend framework and HTML/CSS/Bootstrap for the frontend</li>
+                  <li>Enabled real-time seat availability tracking, user registration/login, ticket booking, and cancellation functionalities</li>
+                  <li>Designed relational database models for buses, users, routes, and transactions using Django ORM with SQLite</li>
+                  <li>Implemented CRUD operations for admin to manage schedules, routes, and booking records efficiently</li>
+                  <li>Ensured form-level validation, session handling, and secure login using Django's builtin authentication system</li>
+                  <li>Achieved 90%+ reduction in manual booking effort through system automation</li>
+                  <li>Deployed the application locally and demonstrated with test users for seamless booking experience</li>
+                </ul> 
+            </div>
+            <div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Django</span><span class="tag">Tailwind CSS</span><span class="tag">Vercel</span><span class="tag">SQLite</span><span class="tag">Django ORM</span><span class="tag">Django Authentication</span></div>
+            <div class="project-links">
+              <a href="https://github.com/yourusername/project" target="_blank">GitHub →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <!-- ─── EXPERIENCE ─── -->
+  <section id="experience">
+    <div class="section-inner">
+      <p class="section-label">Work History</p>
+      <h2 class="section-title">Experience</h2>
+      <div class="divider"></div>
+      <!-- EDIT: fill your internships/jobs – duplicate .exp-item as needed -->
+
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div>
+          <div class="exp-role">Software Engineering Intern</div>
+          <div class="exp-company">IQ Math Technologies</div>
+          <div class="exp-period">January 2025 – May 2025 · Remote / Chennai</div>
+          <div class="exp-desc">Brief overview of the role and my responsibilities.</div>
+          <ul class="exp-bullets">
+            <li>Contributed to the development and optimization of web-based educational tools using Python, JavaScript, and Django framework, applying object oriented design and design pattern principles to improve maintainability.</li>
+            <li>Assisted in implementing interactive modules and logic-based quizzes, improving customer experience and engagement by 30% through iterative analyze-and-adjust cycles.</li>
+            <li>Collaborated with a team of developers to debug, test, and enhance backend features, ensuring system stability and responsiveness via code review and adherence to coding standard.</li>
+            <li>Worked with REST APIs to fetch and display dynamic content, enhancing the modularity and scalability of the application core core service components.</li>
+            <li>Gained hands-on experience in version control with Git and followed agile methodologies during weekly sprint reviews with commitment to delivery timelines.</li>
+            <li>Improved code efficiency and readability by refactoring legacy functions and documenting modules, driving continuous improvement across the codebase.</li>
+            <li>Contributed to the design of a financial literacy tool within the platform, simplifying complex budgeting concepts for students and strengthening user experience through customer insight.</li>
+          </ul>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- ─── ACHIEVEMENTS ─── -->
+<section id="achievements">
+  <div class="section-inner">
+    <p class="section-label">Recognition</p>
+    <h2 class="section-title">Achievements</h2>
+    <div class="divider"></div>
+    <div class="ach-grid">
+
+      <div class="ach-card">
+        <img class="ach-photo" src="./ISTE Award.png" alt="Achievement 1"
+          onerror="this.style.display='none'"/>
+        <div class="ach-body">
+          <div class="ach-icon">🏆</div>
+          <div class="ach-title">ISTE Best Student Award 2024</div>
+          <div class="ach-detail">Honored with the ISTE Best Student Award for exceptional academic performance, leadership qualities, and active participation in technical and professional activities.  
+Recognized at the 23rd ISTE Tamil Nadu Section Students' Annual Convention for outstanding contribution to engineering education and student initiatives.  
+Awarded by the Indian Society for Technical Education (ISTE), a premier national body promoting the quality and standards of technical education in India.  
+This achievement reflects a commitment to excellence, innovation, and continuous personal and professional growth.  
+Grateful for the guidance, mentorship, and support from faculty, peers, and family throughout the journey.</div>
+        </div>
+      </div>
+
+      <div class="ach-card">
+        <img class="ach-photo" src="./CV Raman Award.png" alt="Achievement 2"
+          onerror="this.style.display='none'"/>
+        <div class="ach-body">
+          <div class="ach-icon">🎖️</div>
+          <div class="ach-title">Dr Sir C.V.Raman Educational Excellence Award for Best Student 2024</div>
+          <div class="ach-detail">Received the prestigious Dr. C. V. Raman Educational Excellence Award for outstanding academic achievements, leadership skills, and contributions to research and innovation.  
+Selected by IJARSCT during the First International Conference ICEIT 2024 among numerous talented participants.  
+The award honors students who embody the spirit of excellence, scientific curiosity, and commitment to advancing knowledge, inspired by the legacy of Dr. C. V. Raman.  
+This recognition highlights consistent academic excellence, technical expertise, and dedication to learning.  
+Grateful to the organizing committee and mentors who supported and guided me throughout the journey.</div>
+        </div>
+      </div>
+
+      <div class="ach-card">
+        <img class="ach-photo" src="./YOUNG ACHIEVER.png" alt="Achievement 3"
+          onerror="this.style.display='none'"/>
+        <div class="ach-body">
+          <div class="ach-icon">🎖️</div>
+          <div class="ach-title">International Young Achiever Award</div>
+          <div class="ach-detail">Grateful recipient of the prestigious International Young Achiever Award in the educational field, bestowed upon me by Research Culture Society. As a student deeply passionate about learning and making a difference, this recognition fuels my dedication to educational excellence. I'm committed to leveraging my skills and experiences to create positive impacts within academia and beyond. Through ongoing research endeavors and active involvement in educational organizations, I aim to contribute meaningfully to shaping the future of learning. Grateful for the opportunities to collaborate with like-minded peers and mentors, I strive to continuously grow and innovate in the pursuit of educational advancement. Excited to continue this journey of exploration and impact, fueled by curiosity, dedication, and a drive for positive change.</div>
+        </div>
+      </div>
+
+      <div class="ach-card">
+        <img class="ach-photo" src="./Domain Certificate.png" alt="Achievement 4"
+          onerror="this.style.display='none'"/>
+        <div class="ach-body">
+          <div class="ach-icon">🌟</div>
+          <div class="ach-title">NPTEL Domain Scholar</div>
+          <div class="ach-detail">Achieved the NPTEL Domain Scholar certification in Programming by successfully completing a series of core and elective courses with high performance.  
+Courses covered fundamental and advanced programming concepts, including Data Structures, Algorithms, Object-Oriented Programming, and Software Engineering.  
+Demonstrated strong analytical, problem-solving, and coding skills through multiple proctored exams and rigorous assessments.  
+Earned distinction in several courses, showcasing consistent academic excellence and technical expertise.  
+This recognition highlights my commitment to continuous learning and mastering programming principles and empowering stronger in the field of Computer Science.</div>
+        </div>
+      </div>
+
+       <div class="ach-card">
+        <img class="ach-photo" src="./Discipline star.png" alt="Achievement 4"
+          onerror="this.style.display='none'"/>
+        <div class="ach-body">
+          <div class="ach-icon">🌟</div>
+          <div class="ach-title">NPTEL Discipline Star</div>
+          <div class="ach-detail">I’ve been recognized as an NPTEL Discipline Star! This prestigious accolade from the National Programme on Technology Enhanced Learning (NPTEL) marks a significant milestone in my journey of continuous learning and professional development. NPTEL’s rigorous and comprehensive courses have been instrumental in broadening my knowledge and honing my skills in Programming. Earning the Discipline Star status is not just an honor but a testament to my commitment to excellence and perseverance. The in-depth lectures, practical assignments, and assessments provided by NPTEL have challenged me to push my boundaries and achieve a deeper understanding of complex concepts.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ─── CERTIFICATIONS ─── -->
+  <section id="certifications">
+    <div class="section-inner">
+      <p class="section-label">Credentials</p>
+      <h2 class="section-title">Certifications</h2>
+      <div class="divider"></div>
+      <!-- EDIT: your certifications -->
+      <div class="cert-list">
+        <div class="cert-card">
+          <div class="cert-badge">☁️</div>
+          <div>
+            <div class="cert-name">Get started with Microsoft 365 Copilot Chat</div>
+            <div class="cert-issuer">Microsoft</div>
+            <div class="cert-date">Issued: May 2026</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge">🤖</div>
+          <div>
+            <div class="cert-name">Explore Generative AI</div>
+            <div class="cert-issuer">Microsoft</div>
+            <div class="cert-date">Issued: May 2026</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Software Engineering Job Simulation</div>
+            <div class="cert-issuer">JP Morgan Chase and Co</div>
+            <div class="cert-date">Issued: March 2026</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">The Full Stack by Meta </div>
+            <div class="cert-issuer">Coursera</div>
+            <div class="cert-date">Issued: 2023</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Data Structures and Algorithms using Java</div>
+            <div class="cert-issuer">NPTEL</div>
+            <div class="cert-date">Issued: Jul-Oct 2024</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Web Technology Full Stack using Django</div>
+            <div class="cert-issuer">Edunet and EY</div>
+            <div class="cert-date">Issued: jan-may 2024</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Programming in Modern C++</div>
+            <div class="cert-issuer">NPTEL</div>
+            <div class="cert-date">Issued: Jan-Apr 2024</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Introduction to Internet of Things (IoT)</div>
+            <div class="cert-issuer">NPTEL</div>
+            <div class="cert-date">Issued: Jan-Apr 2024</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Programming in Java</div>
+            <div class="cert-issuer">NPTEL</div>
+            <div class="cert-date">Issued: Jul-Oct 2023</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Cloud Computing</div>
+            <div class="cert-issuer">NPTEL</div>
+            <div class="cert-date">Issued: Jul-Oct 2023</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">📊</div>
+          <div>
+            <div class="cert-name">Introduction to Machine Learning</div>
+            <div class="cert-issuer">NPTEL</div>
+            <div class="cert-date">Issued: Jul-Sept 2023</div>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-badge">💡</div>
+          <div>
+            <div class="cert-name">Microsoft Word,Excel and Powerpoint</div>
+            <div class="cert-issuer">Microsoft</div>
+            <div class="cert-date">Issued: 2022</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── JOURNAL PUBLICATIONS ─── -->
+  <section id="publications">
+    <div class="section-inner">
+      <p class="section-label">Research</p>
+      <h2 class="section-title">Journal Publications</h2>
+      <div class="divider"></div>
+      <!-- EDIT: your papers – duplicate .journal-item for each -->
+      <div class="journal-list">
+
+        <div class="journal-item">
+          <div class="journal-title">Empowering Self sovereign Digital Identities:A Blockchain and Machine Learning Approach for Enhanced Privacy and Security</div>
+          <div class="journal-venue">16th IEEE Conference on Computing, Communication and Network Technologies (ICCCNT 2025).</div>
+        </div>
+
+        <div class="journal-item">
+          <div class="journal-title">Understanding the Effects of Model Optimization Methods in Enhanced CNNs</div>
+          <div class="journal-venue">IEEE Xplore, DOI: 10.1109/ICAEECI58247.2023.10370884,January 2024</div>
+          <a href="https://ieeexplore.ieee.org/document/10370884" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+        <div class="journal-item">
+          <div class="journal-title">Connected World:A Comprehensive Survey of IOT Technologies and their Challenges</div>
+          <div class="journal-venue">International Conference on Engineering and Technology (ICET 2023),21 and 22 September 2023</div>
+        </div>
+
+        <div class="journal-item">
+          <div class="journal-title">A Critique of the Powerful and Contemporary Intrusion Detection Data</div>
+          <div class="journal-venue">IJARESM,Volume 11 Issue 7,July 2023</div>
+          <a href="https://www.ijaresm.com/a-critique-of-the-powerful-and-contemporary-intrusion-detection-data" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+        
+        <div class="journal-item">
+          <div class="journal-title">Deep Learning Algorithm for predicting the brain tumor:An survey</div>
+          <div class="journal-venue">JETIR,Volume 10,Issue 5,May 2023</div>
+          <a href="https://www.jetir.org/view?paper=JETIR2305119" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+        <div class="journal-item">
+          <div class="journal-title">Crop Recommendation System on Machine Learning</div>
+          <div class="journal-venue">IJIRMF,Volume 9,Issue 5,DOI:10.2015/IJIRMF/202303020,March 2023</div>
+          <a href="https://www.ijirmf.com/wp-content/uploads/IJIRMF202303020-min.pdf" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+         <div class="journal-item">
+          <div class="journal-title">Drug Addiction Prediction by Machine Learning Techniques:A case Study</div>
+          <div class="journal-venue">IJSDR,Volume 8,Issue 2,February 2023</div>
+          <a href="https://ijsdr.org/viewpaperforall?paper=IJSDR2302018" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+        <div class="journal-item">
+          <div class="journal-title">Machine Learning Algorithm for Predicting and Classification of Lung cancer</div>
+          <div class="journal-venue">IJRAW,Volume 1,Issue 16,Pages 121-124,2022</div>
+          <a href="https://academicjournal.ijraw.com/archive/y2022/v1/i16/mDecember/Machine%20Learning%20Algorithm%20for%20Predicting%20and%20Classification%20of%20Lung%20Cancer" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+        <div class="journal-item">
+          <div class="journal-title">A study of the Literature on Cardiovascular Disease Prediction methods</div>
+          <div class="journal-venue">IRJET,Volume 9,Issue 11,November 2022</div>
+          <a href="https://www.irjet.net/archives/V9/i11/IRJET-V9I11113.pdf" class="journal-link" target="_blank">Read Paper →</a>
+        </div>
+
+
+
+        
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXTRA CURRICULAR ─── -->
+  <section id="extracurricular">
+    <div class="section-inner">
+      <p class="section-label">Beyond Academics</p>
+      <h2 class="section-title">Extra Curricular Activities</h2>
+      <div class="divider"></div>
+      <!-- EDIT: your activities -->
+      <div class="extra-grid">
+        <div class="extra-card">
+          <div class="extra-icon">💻</div>
+          <div class="extra-name">Student Secretary </div>
+          <div class="extra-role">Dept of CSE· 2022–2025</div>
+          <div class="extra-desc">
+            <ul>
+              <li>Served as Student Secretary, representing student interests and acting as a bridge between faculty and students.</li>
+              <li>Coordinated departmental activities, academic initiatives, and student development programs.</li>
+              <li>Organized technical events, seminars, workshops, and inter-department competitions.</li>
+              <li>Assisted in planning and execution of academic and cultural events at departmental level.</li>
+              <li>Collaborated with faculty members and student teams to improve communication and event efficiency.</li>
+              <li>Developed leadership, coordination, and stakeholder management skills through active departmental involvement.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="extra-card">
+          <div class="extra-icon">👨‍🏫</div>
+          <div class="extra-name">Talent Quest For India</div>
+          <div class="extra-role">Instructor · 2023–2025</div>
+          <div class="extra-desc">
+            <ul>
+              <li>Volunteered as an instructor under the “Talent Quest for India” initiative (ZHAGARAM), focused on education equity and student empowerment.</li>
+              <li>Trained and mentored students from government schools, preparing them for Tamil scholarship examinations.</li>
+              <li>Delivered structured learning sessions to improve problem-solving skills, academic performance, and exam readiness.</li>
+              <li>Contributed to bridging the education gap by providing accessible learning support to underprivileged students.</li>
+              <li>Collaborated with a team of volunteers to design teaching materials and conduct interactive learning sessions.</li>
+              <li>Strengthened leadership, communication, and mentoring skills through consistent student engagement.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="extra-card">
+          <div class="extra-icon">🎨</div>
+          <div class="extra-name">Student Coordinator</div>
+          <div class="extra-role">Paavai Institutions · 2022–2025</div>
+          <div class="extra-desc">
+            <ul>
+              <li>Served as Overall Student Coordinator for Tech Learning Platform and Tamizh Mandram English Club, leading student engagement and technical learning initiatives.</li>
+              <li>Conducted training sessions on emerging technologies for junior students, benefiting over 200+ learners.</li>
+              <li>Delivered structured workshops on programming and trending technologies, improving technical awareness among peers.</li>
+              <li>Organized and coordinated multiple technical and cultural events at the department and college level.</li>
+              <li>Collaborated with faculty and student teams to plan events, manage logistics, and ensure successful execution.</li>
+              <li>Strengthened leadership, public speaking, and event management skills through continuous student involvement.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!--
+        <div class="extra-card">
+          <div class="extra-icon">🏃</div>
+          <div class="extra-name">Sports – Cricket</div>
+          <div class="extra-role">University Team · 2021–2023</div>
+          <div class="extra-desc">Represented university in inter-university cricket tournaments at state level.</div>
+        </div>
+      -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact">
+    <div class="section-inner">
+      <p class="section-label">Let's Talk</p>
+      <h2 class="section-title">Get in Touch</h2>
+      <div class="divider"></div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>I'm always open to discussing research collaborations, internship opportunities, interesting projects, or just a good conversation. Drop a message and I'll get back to you!</p>
+          <!-- EDIT: your contact links -->
+          <div class="contact-links">
+            <a href="mailto:you@email.com" class="contact-link">
+              <span class="contact-link-icon">📧</span> tamizhan2603@email.com
+            </a>
+            <a href="https://www.linkedin.com/in/tamizhan-e-cse/" class="contact-link" target="_blank">
+              <span class="contact-link-icon">💼</span> LinkedIn: TAMIZHAN ELANGO
+            </a>
+            <a href="https://github.com/Tamizhan-E" class="contact-link" target="_blank">
+              <span class="contact-link-icon">🐙</span> GitHub: Tamizhan-E
+            </a>
+            <!-- <a href="https://scholar.google.com/citations?user=XXXX" class="contact-link" target="_blank">
+              <span class="contact-link-icon">📚</span> Google Scholar
+            </a> -->
+          </div>
+        </div>
+        <div>
+          <div class="contact-form">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Jane Smith"/>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="jane@example.com"/>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Hi! I'd love to connect about…"></textarea>
+            </div>
+            <!-- NOTE: To make this form functional, connect it to Formspree, EmailJS, or any backend -->
+            <button class="btn btn-primary" style="align-self:flex-start" onclick="alert('Form not yet wired up — add your email service here!')">Send Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <p>Designed & built by <span>Tamizhan Elango</span> · © 2026</p>  <!-- EDIT -->
+  </footer>
+
+</body>
+</html>
